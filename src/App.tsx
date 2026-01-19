@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { bitable, FieldType, IAttachmentField, IFieldMeta } from '@lark-base-open/js-sdk'
+import { Analytics } from '@vercel/analytics/react'
 import './App.css'
 
 /**
@@ -223,7 +224,7 @@ function App() {
               }
 
               // 下载附件
-              addLog(`正在下载附件: ${fileName}`, 'info')
+              addLog(`正在下载���件: ${fileName}`, 'info')
               const response = await fetch(url)
               if (!response.ok) throw new Error(`下载失败: ${response.statusText}`)
               let blob = await response.blob()
@@ -279,6 +280,7 @@ function App() {
 
   return (
     <div className="container">
+      <Analytics />
       <h1>图片尺寸调整</h1>
       
       <div className="card">
