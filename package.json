@@ -10,9 +10,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@lark-base-open/js-sdk": "latest",
+    "@vercel/analytics": "^1.6.1",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "@lark-base-open/js-sdk": "latest"
+    "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.15",
